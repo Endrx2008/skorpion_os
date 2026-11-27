@@ -95,7 +95,7 @@ app SKAI sono GPL-3.0-or-later nei loro repository.
 **✅ Fatto**
 - ISO Cinnamon, Lite e Mantis
 - Procedura guidata di SKAI e SKAI Manager · launcher · sk_files · skaifox · sk_office · sk_mail
-- SKAI_ Memory, la memoria condivisa dalle app · sk_notes 0.5.0 per PC e Android
+- SKAI_ Memory, la memoria condivisa dalle app · sk_notes per PC e Android (promemoria, widget Android, disegno nei canvas)
 
 **🚧 In corso**
 - **flowforge** — app store per creare le tue app con il vibe coding
