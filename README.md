@@ -39,9 +39,9 @@ Skorpion OS is against AI that makes people lazy and against AI that replaces ar
 
 | Edition | Base | Desktop | Size | Best for |
 |---|---|---|---|---|
-| **Cinnamon** | Debian | Cinnamon | 3.6 GB | Full desktop — recommended for your first install |
-| **Lite** | Debian | i3 | 3.3 GB | Older hardware or a minimal base |
-| **Mantis** | Arch | Hyprland | 2.9 GB | Rolling release with a tiling compositor |
+| **Cinnamon** | Debian | Cinnamon | 3.9 GB | Full desktop — recommended for your first install |
+| **Lite** | Debian | i3 | 3.6 GB | Older hardware or a minimal base |
+| **Mantis** | Arch | Hyprland | 3.1 GB | Rolling release with a tiling compositor |
 
 Every edition starts with the SKAI setup wizard, which installs Ollama and the model you choose, and
 includes the whole SKAI suite: SKAI Manager (Alt + F9), sk_files and the add-ons for Firefox,
@@ -69,7 +69,7 @@ Smaller models (down to qwen2.5:3b) can be chosen in the wizard for less powerfu
 | [skai_manager](https://github.com/Endrx2008/skai_manager) | SKAI setup wizard and SKAI Manager: models, on/off, remote PC | in the ISO |
 | [launcher](https://github.com/Endrx2008/launcher) | Skorpion launcher with SKAI chat, multicalculator, guide (Lite, Mantis) | in the ISO |
 | [sk_files](https://github.com/Endrx2008/sk_files) | terminal file assistant in plain language | in the ISO |
-| [sk_notes](https://github.com/Endrx2008/sk_notes) | Markdown notes for PC and Android, and SKAI_ Memory, the memory all SKAI apps share | [release](https://github.com/Endrx2008/sk_notes/releases/latest): .deb, Arch package, APK |
+| [sk_notes](https://github.com/Endrx2008/sk_notes) | Markdown notes for PC and Android, and SKAI_ Memory, the memory all SKAI apps share (in development) | [release](https://github.com/Endrx2008/sk_notes/releases/latest): .deb, Arch package, APK |
 | [sk_office](https://github.com/Endrx2008/sk_office) | SKAI for LibreOffice — Writer, Calc and Math | [release](https://github.com/Endrx2008/sk_office/releases/latest): .oxt |
 | [sk_mail](https://github.com/Endrx2008/sk_mail) | SKAI for Thunderbird — mail and calendar | [release](https://github.com/Endrx2008/sk_mail/releases/latest): .xpi |
 | [skaifox](https://github.com/Endrx2008/skaifox) | SKAI for Firefox — searches, opens and reads pages | [release](https://github.com/Endrx2008/skaifox/releases/latest): .xpi |
@@ -95,9 +95,9 @@ the SKAI apps are GPL-3.0-or-later in their own repositories.
 **✅ Done**
 - Cinnamon, Lite and Mantis ISOs
 - SKAI setup wizard and SKAI Manager · launcher · sk_files · skaifox · sk_office · sk_mail
-- SKAI_ Memory, the memory shared by the apps · sk_notes for PC and Android (reminders, Android widgets, drawing in canvas)
 
 **🚧 In progress**
+- **SKAI_ Memory**, the memory shared by the apps · **sk_notes** for PC and Android (reminders, Android widgets, drawing in canvas)
 - **flowforge** — app store to build your own apps with vibe coding
 - **sk_images** — AI-powered image search
 
