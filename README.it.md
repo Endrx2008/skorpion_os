@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🦂 Skorpion OS
+# Skorpion OS
 
 **Una distribuzione Linux leggera con un'IA locale integrata — il tuo maggiordomo, non il tuo padrone.**
 
@@ -27,11 +27,11 @@ inizia e dare potere agli esperti. E se l'IA non la vuoi, SKAI Manager la spegne
 
 ## Filosofia
 
-- 🤵 **L'IA come maggiordomo, non come padrone** — aiuta, non prende il controllo
-- 🔒 **La privacy è un diritto** — modelli locali, dati locali
-- 🧱 **Tante basi, nessun limite** — basi e desktop diversi, scegli tu
-- 🪶 **Leggero e libero** — un sistema che rispetta il tuo hardware e la tua libertà
-- 💚 **Open source per scelta**
+- **L'IA come maggiordomo, non come padrone** — aiuta, non prende il controllo
+- **La privacy è un diritto** — modelli locali, dati locali
+- **Tante basi, nessun limite** — basi e desktop diversi, scegli tu
+- **Leggero e libero** — un sistema che rispetta il tuo hardware e la tua libertà
+- **Open source per scelta**
 
 Skorpion OS è contro l'IA che rende pigri e contro l'IA che sostituisce gli artisti.
 
@@ -48,6 +48,10 @@ include tutta la suite SKAI: SKAI Manager (Alt + F9), sk_files e i componenti pe
 Thunderbird e LibreOffice. Lite e Mantis aggiungono il launcher Skorpion (Alt + F1) con la multicalcolatrice
 e la guida (Alt + F3); Cinnamon tiene il suo menu. La sessione
 live parte senza password. ISO e checksum sono su [SourceForge](https://sourceforge.net/projects/skos/files/).
+
+Le app di una ISO sono le versioni pronte nel momento in cui è stata creata. Nei loro repository possono
+esserci aggiornamenti più recenti, che arrivano in Skorpion OS con la versione successiva; le app che hanno
+una release si possono anche aggiornare a mano, come spiega ciascun repository.
 
 ## Requisiti minimi
 
@@ -68,7 +72,7 @@ qwen2.5:3b). La ricerca web (DuckDuckGo) serve solo a cercare informazioni — m
 |---|---|---|
 | [skai_manager](https://github.com/Endrx2008/skai_manager) | procedura guidata di SKAI e SKAI Manager: modelli, acceso/spento, PC remoto | nella ISO |
 | [launcher](https://github.com/Endrx2008/launcher) | launcher Skorpion con chat SKAI, multicalcolatrice, guida (Lite, Mantis) | nella ISO |
-| [sk_files](https://github.com/Endrx2008/sk_files) | assistente per i file da terminale, a parole | nella ISO |
+| [sk_files](https://github.com/Endrx2008/sk_files) | colonna SKAI per il file manager Nemo: riordina, crea ed elimina file a parole | nella ISO |
 | [sk_notes](https://github.com/Endrx2008/sk_notes) | note in Markdown per PC e Android, e SKAI_ Memory, la memoria condivisa da tutte le app SKAI (in sviluppo) | [release](https://github.com/Endrx2008/sk_notes/releases/latest): .deb, pacchetto Arch, APK |
 | [sk_office](https://github.com/Endrx2008/sk_office) | SKAI per LibreOffice — Writer, Calc e Math | [release](https://github.com/Endrx2008/sk_office/releases/latest): .oxt |
 | [sk_mail](https://github.com/Endrx2008/sk_mail) | SKAI per Thunderbird — posta e calendario | [release](https://github.com/Endrx2008/sk_mail/releases/latest): .xpi |
@@ -92,16 +96,16 @@ app SKAI sono GPL-3.0-or-later nei loro repository.
 
 ## Roadmap
 
-**✅ Fatto**
+**Fatto**
 - ISO Cinnamon, Lite e Mantis
 - Procedura guidata di SKAI e SKAI Manager · launcher · sk_files · skaifox · sk_office · sk_mail
 
-**🚧 In corso**
+**In corso**
 - **SKAI_ Memory**, la memoria condivisa dalle app · **sk_notes** per PC e Android (promemoria, widget Android, disegno nei canvas)
 - **flowforge** — app store per creare le tue app con il vibe coding
 - **sk_images** — ricerca di immagini con l'IA
 
-**🗓️ In programma**
+**In programma**
 - **skai-finetune** — fine-tuning del modello per un'integrazione più precisa
 
 ## Contribuire
@@ -115,12 +119,12 @@ Skorpion OS è sviluppato da un solo manutentore — **cerchiamo collaboratori!*
 - l'estensione per il browser
 
 Apri una issue, manda una pull request, o vieni agli incontri del [PN LUG](https://pnlug.it) a Pordenone,
-ogni martedì sera. Puoi anche sostenere il progetto su [Ko-fi](https://ko-fi.com/I3X828AUUL) 💚
+ogni martedì sera. Puoi anche sostenere il progetto su [Ko-fi](https://ko-fi.com/I3X828AUUL).
 
 ---
 
 <div align="center">
 
-Fatto con 🦂 da **Enrico Miot (EndrX)** — fondatore e manutentore
+Realizzato da **Enrico Miot (EndrX)** — fondatore e manutentore
 
 </div>
