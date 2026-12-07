@@ -89,8 +89,9 @@ Materiale generale del progetto, non il codice delle app (ogni app ha il suo rep
 | `system-images/skorpion_logo/` | il logo di Skorpion OS: `skorpion_logo.svg`, `skorpion_logo_white.svg`, con il nome (`skorpion_logo_name.svg`) e l'icona del menu (`menu.png`) |
 | `system-images/wallpaper4.png`, `wallpaper4-1.png` | sfondi della versione attuale |
 | `ventoy_theme/sk_vnt_theme.7z` | **sk_vnt_theme**, il tema del menu di avvio per una chiavetta [Ventoy](https://www.ventoy.net): estrailo nella radice della prima partizione della chiavetta (aggiunge `ventoy/ventoy.json` e `ventoy/sk_vnt_theme/`, 1920×1080). Basato su ventoy-pop di Diego Duarte, vedi `CREDITS` nel tema |
+| `grub_theme/skorpion-grub-theme.tar.gz` | il **tema di GRUB** di Skorpion OS: sfondo `wallpaper4.png`, il menu al centro in un riquadro semitrasparente, lo scorpione bianco accanto a ogni voce Skorpion (anche i kernel vecchi), un ingranaggio accanto a *UEFI Firmware Settings*, **Restart** (riavvia, tasto R) e **Shut down** (spegni, tasto S) in basso. Estrailo e lancia `sudo sh install.sh` (`--remove` per tornare al menu di Debian); il `README.txt` dentro spiega cosa cambia |
 
-**Licenza:** le immagini e il tema Ventoy di questo repository sono rilasciati sotto GPL-3.0-or-later (vedi
+**Licenza:** le immagini, il tema Ventoy e il tema di GRUB di questo repository sono rilasciati sotto GPL-3.0-or-later (vedi
 [LICENSE](LICENSE)). Skorpion OS è un insieme di molti programmi: ognuno mantiene la propria licenza, e le
 app SKAI sono GPL-3.0-or-later nei loro repository.
 
