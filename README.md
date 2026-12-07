@@ -90,8 +90,9 @@ General material of the project, not the code of the apps (each app has its own 
 | `system-images/wallpaper4.png`, `wallpaper4-1.png` | wallpapers of the current release |
 | `ventoy_theme/sk_vnt_theme.7z` | **sk_vnt_theme**, the boot-menu theme for a [Ventoy](https://www.ventoy.net) USB stick: extract it at the root of the stick's first partition (it adds `ventoy/ventoy.json` and `ventoy/sk_vnt_theme/`, 1920×1080). Based on ventoy-pop by Diego Duarte, see `CREDITS` in the theme |
 | `grub_theme/skorpion-grub-theme.tar.gz` | the **GRUB theme** of Skorpion OS: `wallpaper4.png` as background, the menu in the middle in a semi-transparent box, the white scorpion next to every Skorpion entry (old kernels too), a white window next to Windows, a gear next to *UEFI Firmware Settings*, **Restart** (key R) and **Shut down** (key S) at the end of the list, with smaller grey icons. Extract it and run `sudo sh install.sh` (`--remove` to go back to the Debian menu); `README.txt` inside says what it changes |
+| `plymouth_theme/skorpion-plymouth-theme.tar.gz` | the **Plymouth theme** (boot splash) of Skorpion OS, made to match the GRUB theme: the same background, the white scorpion in the middle with a pulsing orange glow and an orange loading ring under it. Install it with `sudo tar xzf skorpion-plymouth-theme.tar.gz -C /usr/share/plymouth/themes` and `sudo plymouth-set-default-theme -R skorpion-viola` |
 
-**License:** the images, the Ventoy theme and the GRUB theme of this repository are released under GPL-3.0-or-later (see
+**License:** the images, the Ventoy theme, the GRUB theme and the Plymouth theme of this repository are released under GPL-3.0-or-later (see
 [LICENSE](LICENSE)). Skorpion OS itself is a collection of many programs: each keeps its own license, and
 the SKAI apps are GPL-3.0-or-later in their own repositories.
 
