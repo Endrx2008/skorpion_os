@@ -53,15 +53,11 @@ Le app di una ISO sono le versioni pronte nel momento in cui è stata creata. Ne
 esserci aggiornamenti più recenti, che arrivano in Skorpion OS con la versione successiva; le app che hanno
 una release si possono anche aggiornare a mano, come spiega ciascun repository.
 
-## Requisiti minimi
+## Requisiti
 
-| Risorsa | Requisito |
-|---|---|
-| **CPU** | 4+ core, x86_64, Intel/AMD con AVX2 |
-| **RAM** | 8 GB (16 GB per il modello consigliato, qwen2.5:14b) |
-| **GPU** | 4 GB di VRAM, consigliata NVIDIA con CUDA 11+ |
-| **Spazio** | 20 GB+ |
-| **Internet** | serve al primo avvio per scaricare Ollama e il modello |
+I requisiti dipendono dall'edizione (Lite, Cinnamon o Mantis) e dal modello IA scelto, oppure dall'uso
+del sistema senza IA. Si vedono sul sito, dove puoi scegliere la tua combinazione:
+**[requisiti di Skorpion OS](https://skossite.pages.dev/ita#requirements)**.
 
 Sui computer meno potenti si possono scegliere nella procedura guidata modelli più piccoli (fino a
 qwen2.5:3b). La ricerca web (DuckDuckGo) serve solo a cercare informazioni, mai a elaborare i tuoi dati.
