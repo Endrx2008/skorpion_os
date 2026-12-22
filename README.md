@@ -44,7 +44,7 @@ Skorpion OS is against AI that makes people lazy and against AI that replaces ar
 | **Mantis** | Arch | Hyprland | 3.1 GB | Rolling release with a tiling compositor |
 
 Every edition starts with the SKAI setup wizard, which installs Ollama and the model you choose, and
-includes the whole SKAI suite: SKAI Manager (Alt + F9), sk_files and the add-ons for Firefox,
+includes the whole SKAI suite: SKAI Manager (Alt + F9) and the add-ons for Firefox,
 Thunderbird and LibreOffice. Lite and Mantis add the Skorpion launcher (Alt + F1) with its multicalculator
 and the guide (Alt + F3); Cinnamon keeps its own menu. The live
 session boots without a password. ISOs and checksums are on [SourceForge](https://sourceforge.net/projects/skos/files/).
@@ -68,7 +68,6 @@ Smaller models (down to qwen2.5:3b) can be chosen in the wizard for less powerfu
 |---|---|---|
 | [skai_manager](https://github.com/Endrx2008/skai_manager) | SKAI setup wizard and SKAI Manager: models, on/off, remote PC | in the ISO |
 | [launcher](https://github.com/Endrx2008/launcher) | Skorpion launcher with SKAI chat, multicalculator, guide (Lite, Mantis) | in the ISO |
-| [sk_files](https://github.com/Endrx2008/sk_files) | SKAI column for the Nemo file manager: tidy, create and delete files in plain language | in the ISO |
 | [sk_notes](https://github.com/Endrx2008/sk_notes) | Markdown notes for PC and Android, and SKAI_ Memory, the memory all SKAI apps share (in development) | [release](https://github.com/Endrx2008/sk_notes/releases/latest): .deb, Arch package, APK |
 | [sk_office](https://github.com/Endrx2008/sk_office) | SKAI for LibreOffice: Writer, Calc and Math | [release](https://github.com/Endrx2008/sk_office/releases/latest): .oxt |
 | [sk_mail](https://github.com/Endrx2008/sk_mail) | SKAI for Thunderbird: mail and calendar | [release](https://github.com/Endrx2008/sk_mail/releases/latest): .xpi |
@@ -97,7 +96,7 @@ the SKAI apps are GPL-3.0-or-later in their own repositories.
 
 **Done**
 - Cinnamon, Lite and Mantis ISOs
-- SKAI setup wizard and SKAI Manager · launcher · sk_files · skaifox · sk_office · sk_mail
+- SKAI setup wizard and SKAI Manager · launcher · skaifox · sk_office · sk_mail
 
 **In progress**
 - **SKAI_ Memory**, the memory shared by the apps · **sk_notes** for PC and Android (reminders, Android widgets, drawing in canvas)
