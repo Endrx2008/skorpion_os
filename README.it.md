@@ -69,6 +69,7 @@ qwen2.5:3b). La ricerca web (DuckDuckGo) serve solo a cercare informazioni, mai 
 | [skai_manager](https://github.com/Endrx2008/skai_manager) | procedura guidata di SKAI e SKAI Manager: modelli, acceso/spento, PC remoto | nella ISO |
 | [launcher](https://github.com/Endrx2008/launcher) | launcher Skorpion con chat SKAI, multicalcolatrice, guida (Lite, Mantis) | nella ISO |
 | [sk_notes](https://github.com/Endrx2008/sk_notes) | note in Markdown per PC e Android, e SKAI_ Memory, la memoria condivisa da tutte le app SKAI (in sviluppo) | [release](https://github.com/Endrx2008/sk_notes/releases/latest): .deb, pacchetto Arch, APK |
+| [sk_images](https://github.com/Endrx2008/sk_images) | galleria di foto: SKAI descrive le immagini e le trova per quello che contengono | dal [repository](https://github.com/Endrx2008/sk_images/blob/main/README.it.md#installazione): `install.sh` |
 | [sk_office](https://github.com/Endrx2008/sk_office) | SKAI per LibreOffice: Writer, Calc e Math | [release](https://github.com/Endrx2008/sk_office/releases/latest): .oxt |
 | [sk_mail](https://github.com/Endrx2008/sk_mail) | SKAI per Thunderbird: posta e calendario | [release](https://github.com/Endrx2008/sk_mail/releases/latest): .xpi |
 | [skaifox](https://github.com/Endrx2008/skaifox) | SKAI per Firefox: cerca, apre e legge pagine | [release](https://github.com/Endrx2008/skaifox/releases/latest): .xpi |

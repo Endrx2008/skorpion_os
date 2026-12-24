@@ -69,6 +69,7 @@ Smaller models (down to qwen2.5:3b) can be chosen in the wizard for less powerfu
 | [skai_manager](https://github.com/Endrx2008/skai_manager) | SKAI setup wizard and SKAI Manager: models, on/off, remote PC | in the ISO |
 | [launcher](https://github.com/Endrx2008/launcher) | Skorpion launcher with SKAI chat, multicalculator, guide (Lite, Mantis) | in the ISO |
 | [sk_notes](https://github.com/Endrx2008/sk_notes) | Markdown notes for PC and Android, and SKAI_ Memory, the memory all SKAI apps share (in development) | [release](https://github.com/Endrx2008/sk_notes/releases/latest): .deb, Arch package, APK |
+| [sk_images](https://github.com/Endrx2008/sk_images) | photo gallery: SKAI describes your pictures and finds them by what is in them | from the [repository](https://github.com/Endrx2008/sk_images#install): `install.sh` |
 | [sk_office](https://github.com/Endrx2008/sk_office) | SKAI for LibreOffice: Writer, Calc and Math | [release](https://github.com/Endrx2008/sk_office/releases/latest): .oxt |
 | [sk_mail](https://github.com/Endrx2008/sk_mail) | SKAI for Thunderbird: mail and calendar | [release](https://github.com/Endrx2008/sk_mail/releases/latest): .xpi |
 | [skaifox](https://github.com/Endrx2008/skaifox) | SKAI for Firefox: searches, opens and reads pages | [release](https://github.com/Endrx2008/skaifox/releases/latest): .xpi |
